@@ -309,7 +309,7 @@ If the dedicated network is ever unavailable, paying runs fall back to Apify Pro
 Extract Facebook advertising data for comprehensive cross-platform competitor analysis.
 
 ### 🎬 Video & Content Tools
-**[YouTube Transcript & Metadata Extractor](https://apify.com/dz_omar/youtube-transcript-extractor?fpr=smcx63)**
+**[YouTube Transcript & Metadata Extractor](https://apify.com/dz_omar/youtube-transcript-metadata-extractor?fpr=smcx63)**
 Extract video transcripts, metadata, and analytics from YouTube content.
 
 **[YouTube Full Channel Scraper](https://apify.com/dz_omar/Youtube-Scraper-Pro?fpr=smcx63)**
