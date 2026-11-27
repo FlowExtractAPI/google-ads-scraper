@@ -368,7 +368,7 @@ Comprehensive website security vulnerability scanning.
 ### Need Help?
 
 - 🌐 **Website**: [flowextractapi.com](https://flowextractapi.com)
-- 📧 **Email**: [flowextractapi@outlook.com](mailto:flowextractapi@outlook.com)
+- 📧 **Email**: [support@flowextractapi.com](mailto:support@flowextractapi.com)
 - 🙋 **Apify Profile**: [FlowExtract API](https://apify.com/dz_omar?fpr=smcx63)
 - 💬 **GitHub Issues**: [FlowExtractAPI](https://github.com/FlowExtractAPI)
 
